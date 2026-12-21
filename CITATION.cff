@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this paper, please cite it as below."
+title: "The Great Flourishing: A conjecture that the first multicellular eukaryote became a major new food source for prokaryotes, and that prokaryotic life expanded and adapted in response"
+type: dataset
+authors:
+  - family-names: Leonhard
+    given-names: Robert Donald
+date-released: 2026-12-20
+url: "https://github.com/rdleonhard/great-flourishing"
+repository-code: "https://github.com/rdleonhard/great-flourishing"
+abstract: "A working paper stating an untested conjecture, resting on the Ghostwriter conjecture and on The Great Tumor: that the first multicellular eukaryote was a major new food source for prokaryotes, and that prokaryotic gene families for degrading eukaryotic material expanded when it became abundant, about 2.1 billion years ago. It sets the claim against the published record of that time and proposes dating the bacterial steroid-degradation pathway as a test. Each claim is printed with an objection beside it."
+keywords:
+  - evolutionary biology
+  - prokaryotes
+  - Paleoproterozoic
+  - Francevillian biota
+  - horizontal gene transfer
+  - symbiosis
+  - conjecture
+  - open science
+preferred-citation:
+  type: unpublished
+  title: "The Great Flourishing: A conjecture that the first multicellular eukaryote became a major new food source for prokaryotes, and that prokaryotic life expanded and adapted in response"
+  authors:
+    - family-names: Leonhard
+      given-names: Robert Donald
+  year: 2026
+  month: 12
+  url: "https://github.com/rdleonhard/great-flourishing"
+  notes: "Working draft, 20 December 2026"
