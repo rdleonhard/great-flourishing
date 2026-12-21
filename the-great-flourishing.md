@@ -156,6 +156,7 @@ I use these terms in my own notes. I record them here with the date, 20 December
 | OG (original goo) | The first multicellular eukaryote |
 | GO (Gabon organism) | The organism of the Francevillian biota |
 | Pros, Yukes | Prokaryotes, eukaryotes |
+| Survival of the Defenseless | Persistence of an organism because other organisms feed on it and so keep it: the cultivated side of what is called a cultivation mutualism. Added 21 December 2026; set out in section 1 of the parent paper |
 
 ## Stated from general knowledge, not yet sourced
 
