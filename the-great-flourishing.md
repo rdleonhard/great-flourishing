@@ -55,6 +55,8 @@ The Great Tumor adds that the first multicellular eukaryote was an undifferentia
 
 *Added later on 20 December 2026, in my own words:* "I don't know how long the Great Flourishing happened, but while it did, two things happened: the tumor grew, and so did the eaters. At a point, things got crowded, which the eaters were growing faster than the tumor, then we'd see split off colonies." In standard terms: the first lineage and the prokaryotes feeding on it both increased; the prokaryotes increased faster; and the crowding that followed is when prokaryotic consortia colonised fragments of the first lineage and founded the derived ones.
 
+*Added later on 20 December 2026:* "Yes, the famine works for the split, both algae and the jelly trees." The famine is the fall in primary production of more than 80% about 2.02 billion years ago, described in section 3. Claude proposed it as the date of the crowding and I have adopted it. Its authors attribute it to nutrient supply. The dates are set out in [The Jelly Trees and the Algae](https://github.com/rdleonhard/jelly-trees/blob/main/the-jelly-trees-and-the-algae.md), section 2.
+
 ### Claude's pushback
 
 "Flourishing" has to be pinned to something that can be counted before it can be tested. It could mean more prokaryotic cells, more kinds of prokaryote, or new genes. Those leave different traces and are checked in different ways. The register's prediction picks the third, new gene families, and that is the version the rest of this paper tests.
@@ -88,7 +90,7 @@ Last, "no predators" and "a major food source" have to be reconciled. They fit i
 |---|---|---|
 | Prokaryotes fed on the first lineage | Mats with heterotrophic recycling beside the fossils; fossils pyritised by sulfate reducers | **Agrees, weakly.** Every carcass is eaten |
 | A large pulse of organic matter was consumed | "Massive oxidation of organic matter" at the time of the Gabon beds | **Agrees on timing.** The authors give a different cause, weathering of old rock |
-| Prokaryotic life expanded | Primary production fell by more than 80% shortly afterwards | **Leans against**, if flourishing means more life. The published account of that time is famine |
+| Prokaryotic life expanded | Primary production fell by more than 80% shortly afterwards | **Leans against**, if flourishing means more life. The published account of that time is famine. The author now reads the famine as the point where the feeders outgrew their food (section 2) |
 | Prokaryotes adapted at this time | Most bacterial phyla took up aerobic life after the rise of oxygen | **Agrees on timing.** The authors tie it to oxygen, not to a new food |
 | New gene families for degrading eukaryotic material appeared | Not yet looked for. The largest burst of new families is Archaean, far earlier | **Open.** This is the row the claim depends on |
 
