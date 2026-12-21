@@ -53,6 +53,8 @@ The Great Tumor adds that the first multicellular eukaryote was an undifferentia
 
 **The flourishing may have changed the atmosphere and the oceans in turn.** I hold this one loosely.
 
+*Added later on 20 December 2026, in my own words:* "I don't know how long the Great Flourishing happened, but while it did, two things happened: the tumor grew, and so did the eaters. At a point, things got crowded, which the eaters were growing faster than the tumor, then we'd see split off colonies." In standard terms: the first lineage and the prokaryotes feeding on it both increased; the prokaryotes increased faster; and the crowding that followed is when prokaryotic consortia colonised fragments of the first lineage and founded the derived ones.
+
 ### Claude's pushback
 
 "Flourishing" has to be pinned to something that can be counted before it can be tested. It could mean more prokaryotic cells, more kinds of prokaryote, or new genes. Those leave different traces and are checked in different ways. The register's prediction picks the third, new gene families, and that is the version the rest of this paper tests.
