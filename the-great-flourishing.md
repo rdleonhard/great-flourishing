@@ -58,6 +58,16 @@ The Great Tumor adds that the first multicellular eukaryote was an undifferentia
 
 *Added later on 20 December 2026:* "Yes, the famine works for the split, both algae and the jelly trees." The famine is the fall in primary production of more than 80% about 2.02 billion years ago, described in section 3. Claude proposed it as the date of the crowding and I have adopted it. Its authors attribute it to nutrient supply. The dates are set out in [The Jelly Trees and the Algae](https://github.com/rdleonhard/jelly-trees/blob/main/the-jelly-trees-and-the-algae.md), section 2.
 
+*Added 22 December 2026, in my own words, after learning that the oldest fossil with male and female cells is a red alga. Two sentences are omitted where marked, pending a check of their wording:* "Did not expect it to go back that far, let alone to the Red. This must've been the innovation that let it dominate. I mean, yeah, it nails my 'go there and come back' view. So I'm thinking we have an older bottleneck here during the Great Flourishing. A method the Pros discovered during that time is carrying a snack for later. This is achieved by splitting the DNA of the archaeon in half, keeping one cell with the mitochondria and one with the other half of the archaeon (RNA). Whatever is in charge of splitting the DNA and sewing it back together must be bacterial in origin. These primitive sperm and eggs likely got lost and switched around, causing different mutations naturally. The tumor would spread everywhere during this time, making the food source mobile. You would have two compartments in the primitive hulls, like two gonads, one for the eggs, one for the sperm. This was your food source in case you had to bail on the hull and start over again. Why would you have to do that? Stingers? … It could house the Pro's waste too, you know that one guy dropping toxic acid in your pouch. He eats sugar, then converts it to acid, which needs to go far away from the main room, so you throw it down a tube that spills out as we float. Then we start aiming it at other hulls, poisoning their ship, making it uninhabitable. … So we store away emergency rations: two bags, keep them separate so they don't start growing on their own, and we can store them like that for years. If it gets too crowded, we can send some of our crew to farm their own colonies."
+
+*Published work that bears on this, gathered by Claude at my direction. None of these papers proposes the account above.*
+
+- **In red algae the egg stays and the male cell travels.** The female sex cells are not released and the male cells have no flagella ([Lavaut et al. 2022](https://doi.org/10.1126/science.abo6661)).
+- **An animal carries the male cells.** A small crustacean that lives on a red seaweed carries its male cells on its body, and fertilisation rises sharply when the animal is present (the same paper).
+- **The male cell brings a nucleus and nothing else that is known.** After fertilisation the fertilised egg stays on the female and is fed by her. This is from Claude's general knowledge and is not sourced.
+- **The enzyme that cuts the DNA at the start of the exchange is related to an enzyme of archaea** ([Bergerat et al. 1997](https://doi.org/10.1038/386414a0)). That places the cutting on the side of the archaeal host. Where the parts that rejoin and check the DNA came from has not been looked up.
+- **The genes for this division are shared across eukaryotes,** which is taken to mean it was present in their common ancestor ([Malik et al. 2008](https://doi.org/10.1371/journal.pone.0002879)).
+
 ### Claude's pushback
 
 "Flourishing" has to be pinned to something that can be counted before it can be tested. It could mean more prokaryotic cells, more kinds of prokaryote, or new genes. Those leave different traces and are checked in different ways. The register's prediction picks the third, new gene families, and that is the version the rest of this paper tests.
@@ -170,6 +180,7 @@ The claims are the author's. Claude, Anthropic's AI model, wrote the sections he
 ## References
 
 - Aubineau J et al. (2018). *Geobiology*. [10.1111/gbi.12296](https://doi.org/10.1111/gbi.12296)
+- Bergerat A, de Massy B, Gadelle D, Varoutas PC, Nicolas A, Forterre P (1997). *Nature* 386: 414–417. [10.1038/386414a0](https://doi.org/10.1038/386414a0)
 - Bergstrand LH, Cardenas E, Holert J, Van Hamme JD, Mohn WW (2016). *mBio* 7(2): e00166. [10.1128/mBio.00166-16](https://doi.org/10.1128/mBio.00166-16)
 - Canfield DE et al. (2013). *PNAS*. [10.1073/pnas.1315570110](https://doi.org/10.1073/pnas.1315570110)
 - David LA, Alm EJ (2011). *Nature* 469: 93–96. [10.1038/nature09649](https://doi.org/10.1038/nature09649)
@@ -181,3 +192,6 @@ The claims are the author's. Claude, Anthropic's AI model, wrote the sections he
 - Hodgskiss MSW et al. (2019). *PNAS* 116(35): 17207–17212. [10.1073/pnas.1900325116](https://doi.org/10.1073/pnas.1900325116)
 - Kipp MA et al. (2017). *PNAS*. [10.1073/pnas.1615867114](https://doi.org/10.1073/pnas.1615867114)
 - Kump LR et al. (2011). *Science* 334(6063): 1694–1696. [10.1126/science.1213999](https://doi.org/10.1126/science.1213999)
+
+- Lavaut E, Guillemin ML, Colin S, Faure A, Coudret J, Destombe C, Valero M (2022). *Science* 377: 528–530. [10.1126/science.abo6661](https://doi.org/10.1126/science.abo6661)
+- Malik SB, Pightling AW, Stefaniak LM, Schurko AM, Logsdon JM Jr (2008). *PLoS One* 3: e2879. [10.1371/journal.pone.0002879](https://doi.org/10.1371/journal.pone.0002879)
