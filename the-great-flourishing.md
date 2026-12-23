@@ -30,6 +30,23 @@ I set out the history of complex life as a sequence of seven stages. This paper 
 
 ---
 
+## Contents
+
+| | |
+| --- | --- |
+| **1** | [The premise this rests on](#1-the-premise-this-rests-on) |
+| **2** | [The claim](#2-the-claim) |
+| **3** | [What the record shows around 2.1 billion years ago](#3-what-the-record-shows-around-21-billion-years-ago) |
+| **4** | [The tests](#4-the-tests) |
+| **5** | [What would count against the whole](#5-what-would-count-against-the-whole) |
+| | [My shorthand](#my-shorthand) |
+| | [Stated from general knowledge, not yet sourced](#stated-from-general-knowledge-not-yet-sourced) |
+| | [References](#references) |
+
+Each numbered section is laid out the same way: my view, then what has been published that bears on it, then Claude's pushback, then my response.
+
+---
+
 ## 1. The premise this rests on
 
 A multicellular eukaryote cannot originate a major adaptation on its own. Heritable novelty in multicellular eukaryotes is supplied by prokaryotes that are transmitted vertically with the host germline. That is the Ghostwriter conjecture, argued in [its own paper](https://github.com/rdleonhard/ghostwriter-conjecture/blob/main/evolutionary_mechanism.md).
