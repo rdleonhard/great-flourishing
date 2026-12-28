@@ -6,6 +6,7 @@ Robert Donald Leonhard, J.D., LL.M.
 
 [![Status: conjecture, untested](https://img.shields.io/badge/status-conjecture%2C%20untested-f47230)](the-great-flourishing.md)
 [![Read the paper](https://img.shields.io/badge/paper-read%20it-257de0)](the-great-flourishing.md)
+[![Watch the explainer](https://img.shields.io/badge/video-watch%20the%20explainer-d6336c)](https://youtu.be/FnjibOqVzEU)
 [![Premise: the Ghostwriter conjecture](https://img.shields.io/badge/premise-Ghostwriter%20conjecture-8a8f98)](https://github.com/rdleonhard/ghostwriter-conjecture)
 [![Stage 3: The Great Tumor](https://img.shields.io/badge/stage%203-The%20Great%20Tumor-8a8f98)](https://github.com/rdleonhard/great-tumor)
 [![Stage 5: The Jelly Trees and the Algae](https://img.shields.io/badge/stage%205-The%20Jelly%20Trees-8a8f98)](https://github.com/rdleonhard/jelly-trees)
@@ -17,6 +18,12 @@ Robert Donald Leonhard, J.D., LL.M.
 > **About the pushback.** The author asks Claude, Anthropic's AI model, to give rigorous pushback so that he has to defend his conjectures scientifically. The pushback is Claude's. It is not the author's view, and printing it does not mean he accepts it or the standard explanations it relies on.
 
 > **Where the premise stands, 23 December 2026.** Since 3 October the author has asked Claude to find a published result that falsifies the Ghostwriter conjecture. Nothing found so far does, against the claim as he states it, and the test that would settle it has not been run. Every objection raised, including those of Claude's that were wrong or withdrawn, and the step in the argument Claude still does not accept, is in [the record](https://github.com/rdleonhard/ghostwriter-conjecture/blob/main/RECORD.md).
+
+## The explainer video
+
+[![The Great Flourishing explainer video on YouTube](https://img.youtube.com/vi/FnjibOqVzEU/hqdefault.jpg)](https://youtu.be/FnjibOqVzEU)
+
+**[Watch The Great Flourishing on YouTube](https://youtu.be/FnjibOqVzEU)** (a little over 3 minutes). A short cartoon of the author's account, made for biologists on 28 December 2026: the first many-celled body as a gift of food to the prokaryotes, the adapting happening in them and not in the mesh, feeding that grew into something like farms, the eaters outgrowing their food and pieces of the mesh splitting off, the rocks from about 2.1 billion years ago, the predictions that can be dated, and the egg as a snack carried for later. Lines that report published research carry a "Published" tag; everything else is the author's conjecture. The film leaves out the pushback, which is in [the paper](the-great-flourishing.md). The narration is in [media/explainer-script.md](media/explainer-script.md), and the files that build the film are in [media/explainer](media/explainer/).
 
 ## Where this sits
 
@@ -79,9 +86,12 @@ Each section has three parts: **Leonhard's view**, then **Claude's pushback**, t
 ## What is in this repository
 
 ```
-the-great-flourishing.md   the paper: each claim, the pushback, and the author's response
-README.md                  this page
-CITATION.cff               citation metadata
+the-great-flourishing.md          the paper: each claim, the pushback, and the author's response
+README.md                         this page
+CITATION.cff                      citation metadata
+media/explainer-script.md         narration of the explainer film
+media/the-great-flourishing.srt   captions for the explainer film
+media/explainer/                  the files that build the film (on YouTube: https://youtu.be/FnjibOqVzEU)
 ```
 
 ## How this was made
