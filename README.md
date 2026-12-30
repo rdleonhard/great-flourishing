@@ -21,7 +21,9 @@ Robert Donald Leonhard, J.D., LL.M.
 
 ## The explainer video
 
-[![The Great Flourishing explainer video on YouTube](https://img.youtube.com/vi/FnjibOqVzEU/hqdefault.jpg)](https://youtu.be/FnjibOqVzEU)
+[![The Great Flourishing explainer video on YouTube](media/the-great-flourishing-preview.webp)](https://youtu.be/FnjibOqVzEU)
+
+*The preview above plays by itself and is a silent selection of scenes. Click it for the full film with narration and captions.*
 
 **[Watch The Great Flourishing on YouTube](https://youtu.be/FnjibOqVzEU)** (a little over 3 minutes). A short cartoon of the author's account, made for biologists on 28 December 2026: the first many-celled body as a gift of food to the prokaryotes, the adapting happening in them and not in the mesh, feeding that grew into something like farms, the eaters outgrowing their food and pieces of the mesh splitting off, the rocks from about 2.1 billion years ago, the predictions that can be dated, and the egg as a snack carried for later. Lines that report published research carry a "Published" tag; everything else is the author's conjecture. The film leaves out the pushback, which is in [the paper](the-great-flourishing.md). The narration is in [media/explainer-script.md](media/explainer-script.md), and the files that build the film are in [media/explainer](media/explainer/).
 
